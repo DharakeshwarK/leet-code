@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/DharakeshwarK/leet-code/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
+| [0326-power-of-three](https://github.com/DharakeshwarK/leet-code/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,4 +43,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DharakeshwarK/leet-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/DharakeshwarK/leet-code/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
