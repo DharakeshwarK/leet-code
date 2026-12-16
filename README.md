@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/DharakeshwarK/leet-code/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DharakeshwarK/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [1528-shuffle-string](https://github.com/DharakeshwarK/leet-code/tree/master/1528-shuffle-string) |
 ## Math
 |  |
 | ------- |
@@ -32,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/DharakeshwarK/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
+## String
+|  |
+| ------- |
+| [1528-shuffle-string](https://github.com/DharakeshwarK/leet-code/tree/master/1528-shuffle-string) |
 <!---LeetCode Topics End-->
