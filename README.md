@@ -4,11 +4,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/DharakeshwarK/leet-code/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DharakeshwarK/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/DharakeshwarK/leet-code/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
