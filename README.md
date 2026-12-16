@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/DharakeshwarK/leet-code/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/DharakeshwarK/leet-code/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/DharakeshwarK/leet-code/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/DharakeshwarK/leet-code/tree/master/0326-power-of-three) |
 ## Two Pointers
 |  |
@@ -53,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/DharakeshwarK/leet-code/tree/master/0231-power-of-two) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/DharakeshwarK/leet-code/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/DharakeshwarK/leet-code/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
