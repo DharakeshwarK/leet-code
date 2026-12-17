@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/DharakeshwarK/leet-code/tree/master/0867-transpose-matrix) |
 | [1528-shuffle-string](https://github.com/DharakeshwarK/leet-code/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
+| [1672-richest-customer-wealth](https://github.com/DharakeshwarK/leet-code/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
 | ------- |
@@ -75,4 +76,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0867-transpose-matrix](https://github.com/DharakeshwarK/leet-code/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
+| [1672-richest-customer-wealth](https://github.com/DharakeshwarK/leet-code/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
