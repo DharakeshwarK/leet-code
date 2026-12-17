@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DharakeshwarK/leet-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DharakeshwarK/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
+| [0867-transpose-matrix](https://github.com/DharakeshwarK/leet-code/tree/master/0867-transpose-matrix) |
 | [1528-shuffle-string](https://github.com/DharakeshwarK/leet-code/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
 ## Math
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/DharakeshwarK/leet-code/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/DharakeshwarK/leet-code/tree/master/0867-transpose-matrix) |
 ## Number Theory
 |  |
 | ------- |
@@ -71,5 +73,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/DharakeshwarK/leet-code/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
