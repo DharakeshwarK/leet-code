@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/DharakeshwarK/leet-code/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DharakeshwarK/leet-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [1528-shuffle-string](https://github.com/DharakeshwarK/leet-code/tree/master/1528-shuffle-string) |
+| [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
 ## Math
 |  |
 | ------- |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/DharakeshwarK/leet-code/tree/master/0258-add-digits) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/DharakeshwarK/leet-code/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
